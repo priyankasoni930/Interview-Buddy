@@ -322,7 +322,7 @@ NEXT_PUBLIC_GEMINI_API_KEY=
 
 # App Configuration
 NEXT_PUBLIC_INTERVIEW_QUESTION_COUNT=5
-NEXT_PUBLIC_INFORMATION="Enable Video Web Cam and Microphone to Start your AI Generated Mock Interview, It Has 5 questions which you can answer and at the last you will get the report on the basis of your answer. NOTE: We never record your video, Web cam access you can disable at any time if you want"
+NEXT_PUBLIC_INFORMATION="Enable Video Webcam and Microphone to Start your AI Generated Mock Interview, It Has 5 questions which you can answer and at the last you will get the report on the basis of your answer. NOTE: We never record your video, Webcam access you can disable at any time if you want"
 ```
 
 ## 📱 Responsive Design
@@ -476,15 +476,15 @@ NEXT_PUBLIC_INFORMATION="Enable Video Web Cam and Microphone to Start your AI Ge
     /interview/[interviewId]
       /start      - Interview session
       /feedback   - Results page
-  /page.js        - Landing page
-  /layout.js      - Root layout with providers
-  /globals.css    - Global styles
+  page.js         - Landing page
+  layout.js       - Root layout with providers
+  globals.css     - Global styles
 /components
   /ui             - Reusable UI components (shadcn/ui)
 /utils
-  /db.js          - Database connection
-  /schema.js      - Drizzle schema definitions
-  /GeminiAIModal.js - AI service configuration
+  db.js           - Database connection
+  schema.js       - Drizzle schema definitions
+  GeminiAIModal.js - AI service configuration
 /public           - Static assets (images, icons)
 ```
 
